@@ -45,6 +45,12 @@ class Program
         // Console.WriteLine(sizeLabel.ToString());
         #endregion
 
-
+        #region Question04
+        // string[] books = { "Refactoring", "Clean Code", "The Programmatic Programmer" };
+        // for (int i = 0; i < books.Length; i++)
+        // {
+        //     Console.WriteLine($"Book Title: {books[i]}, and Number: {i + 1}");
+        // }
+        #endregion
     }
 }
