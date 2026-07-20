@@ -72,5 +72,13 @@ class Program
         //     index++;
         // } while (index < 3);
         #endregion
+
+        #region Question07
+        // string[] books = { "Refactoring", "Clean Code", "The Programmatic Programmer" };
+        // foreach (string book in books)
+        // {
+        //     Console.WriteLine($"Book Title: {book}");
+        // }
+        #endregion
     }
 }
