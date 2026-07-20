@@ -12,3 +12,4 @@
 /Users/ahmedsaied/Desktop/Dev/dot-net/Assignment02/obj/Debug/net10.0/Assignment02.pdb
 /Users/ahmedsaied/Desktop/Dev/dot-net/Assignment02/obj/Debug/net10.0/Assignment02.genruntimeconfig.cache
 /Users/ahmedsaied/Desktop/Dev/dot-net/Assignment02/obj/Debug/net10.0/ref/Assignment02.dll
+/Users/ahmedsaied/Desktop/Dev/dot-net/Assignment02/obj/Debug/net10.0/Assignment02.sourcelink.json
