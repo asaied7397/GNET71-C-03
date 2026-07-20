@@ -53,5 +53,15 @@ class Program
         // }
 
         #endregion
+
+        #region Question05
+        // string[] books = { "Refactoring", "Clean Code", "The Programmatic Programmer" };
+        // int index = 0;
+        // while (index < 3)
+        // {
+        //     Console.WriteLine($"Book Title: {books[index]}");
+        //     index++;
+        // }
+        #endregion
     }
 }
