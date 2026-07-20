@@ -105,5 +105,15 @@ class Program
         //     Console.WriteLine($"Title: {books[i]}");
         // }
         #endregion
+
+        #region Question10
+        // string[] books = { "Clean Code", "Refactoring", "The Programmatic Programmer" };
+        // void PrintFirstBook(string[] bookList)
+        // {
+        //     if (books.Length == 0) return;
+        //     Console.WriteLine($"First Book: {bookList[0]}");
+        // }
+        // PrintFirstBook(books);
+        #endregion
     }
 }
