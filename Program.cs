@@ -38,6 +38,13 @@ class Program
         // }
         #endregion
 
+        #region Question03
+        // int pages = 464;
+        // StringBuilder sizeLabel = new StringBuilder();
+        // sizeLabel.Append(pages > 300 ? "Long Book" : "Short Book");
+        // Console.WriteLine(sizeLabel.ToString());
+        #endregion
+
 
     }
 }
