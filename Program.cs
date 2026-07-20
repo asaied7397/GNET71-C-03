@@ -6,6 +6,18 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        #region Question01
+        // int pages = 464;
+        // bool isAvailable = true;
+        // if (pages > 300 && isAvailable)
+        // {
+        //     Console.WriteLine("You can borrow the book.");
+        // }
+        // else
+        // {
+        //     Console.WriteLine("You cannot borrow the book.");
+        // }
+        #endregion
+
     }
 }
