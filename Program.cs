@@ -92,7 +92,18 @@ class Program
         //     }
         //     Console.WriteLine($"Title: {books[i]}");
         // }
+        #endregion
 
+        #region Question09
+        // string[] books = { "Clean Code", "Refactoring", "The Programmatic Programmer" };
+        // for (int i = 0; i < books.Length; i++)
+        // {
+        //     if (books[i] == "Refactoring")
+        //     {
+        //         continue;
+        //     }
+        //     Console.WriteLine($"Title: {books[i]}");
+        // }
         #endregion
     }
 }
