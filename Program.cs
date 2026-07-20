@@ -63,5 +63,14 @@ class Program
         //     index++;
         // }
         #endregion
+
+        #region Question06
+        // int index = 0;
+        // do
+        // {
+        //     Console.WriteLine($"Checking Book ....");
+        //     index++;
+        // } while (index < 3);
+        #endregion
     }
 }
