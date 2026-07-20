@@ -19,5 +19,25 @@ class Program
         // }
         #endregion
 
+        #region Question02
+        // string title = "Refactoring";
+        // switch (title)
+        // {
+        //     case "Refactoring":
+        //         Console.WriteLine("Great Choice");
+        //         break;
+        //     case "Clean Code":
+        //         Console.WriteLine("Great Choice");
+        //         break;
+        //     case "Nice Pick":
+        //         Console.WriteLine("Great Choice");
+        //         break;
+        //     default:
+        //         Console.WriteLine("Never heard of it");
+        //         break;
+        // }
+        #endregion
+
+
     }
 }
