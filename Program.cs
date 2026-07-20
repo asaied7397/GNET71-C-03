@@ -80,5 +80,18 @@ class Program
         //     Console.WriteLine($"Book Title: {book}");
         // }
         #endregion
+
+        #region Question08
+        // string[] books = { "Clean Code", "Refactoring", "The Programmatic Programmer" };
+        // for (int i = 0; i < books.Length; i++)
+        // {
+        //     if (books[i] == "Refactoring")
+        //     {
+        //         Console.WriteLine($"Found the book: {books[i]}");
+        //         break;
+        //     }
+        //     Console.WriteLine($"Title: {books[i]}");
+        // }
+        #endregion
     }
 }
